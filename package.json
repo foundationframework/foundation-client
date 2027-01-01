@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-client",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation v2 — foundation-client (D0 package skeleton)",
   "license": "Apache-2.0",
   "type": "module",
@@ -55,9 +55,9 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/foundation-contracts": "3.0.0-alpha.1",
-    "@ottili/foundation-core": "3.0.0-alpha.1",
-    "@ottili/sdk-runtime": "3.0.0-alpha.1"
+    "@ottili/foundation-contracts": "3.0.0-alpha.2",
+    "@ottili/foundation-core": "3.0.0-alpha.2",
+    "@ottili/sdk-runtime": "3.0.0-alpha.2"
   },
   "devDependencies": {
     "typescript": "5.7.2"
