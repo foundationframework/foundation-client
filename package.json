@@ -1,0 +1,72 @@
+{
+  "name": "@ottili/foundation-client",
+  "version": "3.0.0-alpha.1",
+  "description": "Ottili Foundation v2 — foundation-client (D0 package skeleton)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./bootstrap": {
+      "types": "./dist/bootstrap.d.ts",
+      "import": "./dist/bootstrap.js"
+    },
+    "./transport": {
+      "types": "./dist/transport.d.ts",
+      "import": "./dist/transport.js"
+    },
+    "./streaming": {
+      "types": "./dist/streaming.d.ts",
+      "import": "./dist/streaming.js"
+    },
+    "./legacy-v1-adapter": {
+      "types": "./dist/legacy-v1-adapter.d.ts",
+      "import": "./dist/legacy-v1-adapter.js"
+    },
+    "./i18n": {
+      "types": "./dist/i18n/index.d.ts",
+      "import": "./dist/i18n/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "ottili": {
+    "layer": "foundation",
+    "runtime": [
+      "B",
+      "N",
+      "S",
+      "T"
+    ],
+    "runtime_proven_by_d0_consumers": [
+      "N",
+      "S"
+    ],
+    "version_group": "3.0.0-alpha.1",
+    "stage": "D0"
+  },
+  "scripts": {
+    "build": "node ../../tooling/workspace/build-package.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@ottili/foundation-contracts": "3.0.0-alpha.1",
+    "@ottili/foundation-core": "3.0.0-alpha.1",
+    "@ottili/sdk-runtime": "3.0.0-alpha.1"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foundationframework/foundation-client.git"
+  }
+}
